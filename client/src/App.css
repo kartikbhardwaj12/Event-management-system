@@ -266,7 +266,63 @@ main {
 .event-card-body .button {
   margin-top: auto;
 }
+/* Styling for attendee list with buttons */
+.attendees-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
 
+.attendee-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.attendee-item:last-child {
+  border-bottom: none;
+}
+
+.attendee-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.attendee-email {
+  font-size: 0.8em;
+  color: #666;
+}
+
+.attendee-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.button-small {
+  padding: 5px 10px;
+  font-size: 0.9em;
+  line-height: 1; /* Ensures text aligns well */
+}
+
+/* Status text for accepted/rejected */
+.attendee-status {
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.status-accepted {
+  background-color: #e6ffe6;
+  color: #1a7d32;
+}
+
+.status-rejected {
+  background-color: #ffe6e6;
+  color: #cc0000;
+}
 /* Event Detail Page */
 .event-detail-card {
   background-color: var(--bg-light);
